@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F3F4F6; 
+    margin: 0;
+}
+.container {
+    width: 448px;
+    height: 670px;
+    background-color:#FFFFFF;
+    border-radius: 8px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 32px; /* tạo khoảng cách đều hai bên */
+    box-sizing: border-box;
+    margin: 80px auto; /* cách navbar và căn giữa ngang */
+}
+.container.login {
+    height: 359px;
+}
+.register {
+    width: 100%;
+    max-width: 384px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.register h3 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+.info{
+    width: 100%;
+    min-height: 74px;
+}
+.info label {
+    font-size: 14px;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.info input {
+    width: 100%;
+    height: 42px;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    background: #F9FAFB;
+    padding: 0 12px;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    transition: border-color 0.2s;
+    box-sizing: border-box; /* tránh tràn sang bên phải */
+}
+
+.info input:hover {
+    border-color: #3b82f6;
+}
+.info input:focus {
+    border-color: #3b82f6;
+    background: #fff;
+}
+
+.register button {
+    background-color: #22C55E;
+    width: 100%;
+    height: 40px;
+    border-radius: 6px;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+
+
+
+/* Login form button (blue) */
+.login .register button {
+    background-color: #3B82F6;
+}
+.login .register button:hover {
+    background-color: #2563eb;
+}
+
+.register button:hover {
+    background-color: #16a34a; 
+}
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 6px;
+  line-height: 1.3;
+}
+

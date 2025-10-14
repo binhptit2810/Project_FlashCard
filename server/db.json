@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": "9f09",
+      "firstName": "Đặng",
+      "lastName": "Bình",
+      "email": "binhbadboy2810@gmail.com",
+      "password": "123456789"
+    },
+    {
+      "id": "0979",
+      "firstName": "Nguyễn",
+      "lastName": "Quyên",
+      "email": "xiu2810@gmail.com",
+      "password": "xiu123456"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat01",
+      "name": "Từ vựng TOEIC",
+      "description": "Các từ vựng thông dụng trong bài thi TOEIC"
+    },
+    {
+      "id": "cat02",
+      "name": "Động vật",
+      "description": "Từ vựng tiếng Anh về các loài động vật"
+    },
+    {
+      "id": "cat03",
+      "name": "Công nghệ thông tin",
+      "description": "Từ vựng chuyên ngành IT dành cho lập trình viên"
+    }
+  ],
+  "vocabs": [
+    {
+      "id": "v001",
+      "word": "estimate",
+      "meaning": "ước lượng",
+      "example": "We need to estimate the total cost of the project.",
+      "categoryId": "cat01"
+    },
+    {
+      "id": "v002",
+      "word": "recruit",
+      "meaning": "tuyển dụng",
+      "example": "Our company plans to recruit more developers this year.",
+      "categoryId": "cat01"
+    },
+    {
+      "id": "v003",
+      "word": "dog",
+      "meaning": "con chó",
+      "example": "My dog is very friendly with children.",
+      "categoryId": "cat02"
+    },
+    {
+      "id": "v004",
+      "word": "server",
+      "meaning": "máy chủ",
+      "example": "The website is hosted on a powerful server.",
+      "categoryId": "cat03"
+    },
+    {
+      "id": "v005",
+      "word": "database",
+      "meaning": "cơ sở dữ liệu",
+      "example": "The data is stored in a MySQL database.",
+      "categoryId": "cat03"
+    }
+  ]
+}
